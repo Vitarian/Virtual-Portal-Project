@@ -1,0 +1,61 @@
+.catalog-order-controls{display:flex;gap:8px;flex-wrap:wrap;padding:0}.catalog-order-controls label{flex:1;min-width:0}.catalog-order-controls .vpp-select-button{width:100%;margin:0;min-height:var(--control-size);font-size:12px;box-sizing:border-box}.catalog-order-controls .vpp-select-button::after{display:none}
+.vpp-select-menu[data-source=catalogSort] .vpp-select-grid,.vpp-select-menu[data-source=catalogGroup] .vpp-select-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+.vpp-select-menu[data-source^=catalog] .vpp-select-grid>button::before,.vpp-select-menu[data-source^=catalog] .vpp-choice-icon,.vpp-select-menu[data-source^=catalog] .vpp-choice-art{display:none}
+.portal-character-orbit{position:relative;width:min(380px,100%);aspect-ratio:1;align-self:center;justify-self:center;isolation:isolate;container-type:inline-size}
+.portal-character-orbit>svg{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;filter:drop-shadow(0 5px 10px #0003)}
+.portal-orbit-recent{position:absolute;inset:0;display:block;width:100%;height:100%;padding:0;border:0;background:transparent;color:var(--text,#f5f7fb);cursor:pointer;touch-action:manipulation;z-index:2}
+.portal-orbit-recent:hover,.portal-orbit-recent:focus-visible{background:color-mix(in srgb,var(--orbit-color) 20%,transparent);outline:none}
+.portal-orbit-recent:disabled{opacity:.5;cursor:default}
+.portal-orbit-item{position:absolute;width:13%;height:13%;transform:translate(-50%,-50%);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;pointer-events:none}
+.portal-orbit-item img{width:85%;height:65%;object-fit:contain;filter:drop-shadow(0 2px 3px #0006)}
+.orbit-initials{display:grid;place-items:center;width:34px;height:30px;font-weight:800;font-size:15px;color:var(--orbit-color);background:color-mix(in srgb,var(--orbit-color) 9%,transparent);border-radius:8px}.orbit-initials[hidden]{display:none}
+.orbit-caption{max-width:100%;font-size:clamp(8px,2.4cqw,10px);font-weight:650;line-height:1.1;display:block;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;text-align:center}
+.portal-orbit-center{position:absolute;inset:21%;display:grid;place-items:center;z-index:3;border-radius:50%}
+#portal .portal-orbit-center>.sky-character-card,#portal .portal-orbit-center>.disney-slot-shell{width:100%;height:100%;margin:0;max-width:none;max-height:none;--sky-circle:100%}
+#portal .portal-orbit-center>.sky-character-card::after{display:none}
+.orbit-empty-hint{position:absolute;bottom:8%;left:28%;right:28%;text-align:center;font-size:10px;line-height:1.3;color:var(--muted,#91a7c2);pointer-events:none}
+.settings-row.orbit-setting{grid-template-columns:minmax(0,1fr);gap:10px}.orbit-setting .settings-row-main{min-width:0}.orbit-range{display:grid;grid-template-columns:minmax(0,1fr) 40px;align-items:center;gap:12px;width:100%;min-width:0}.orbit-range input{width:100%;margin:0}.orbit-range input{accent-color:var(--accent,#66a8ff);min-height:44px;flex:1;min-width:0}.orbit-range output{display:grid;place-items:center;width:40px;height:36px;border-radius:10px;background:color-mix(in srgb,var(--accent,#66a8ff) 15%,transparent);font-weight:750}
+.disney-player-stack>.portal-character-orbit{width:min(360px,100%);grid-row:2}
+@media(pointer:coarse),(max-width:700px){.slot-action-menu{left:10px!important;right:10px!important;top:auto!important;bottom:max(10px,env(safe-area-inset-bottom))!important;width:auto;min-width:0;max-height:80dvh;overflow-y:auto;overscroll-behavior:contain;border-radius:22px;padding:10px;box-shadow:0 -16px 70px #0008}.slot-action-menu button{min-height:54px;padding:14px 16px;font-size:16px;line-height:1.3;border-radius:13px}.slot-action-menu button+button{border-top:1px solid #ffffff08}.slot-action-menu .sep{margin:6px 0}}
+@media(max-width:700px) and (orientation:portrait){
+ #portal:has(.sky-open-layout):has(.portal-character-orbit) .portal-layout{overflow:auto;align-content:start;scrollbar-width:thin}
+ #portal:has(.portal-character-orbit) .sky-open-layout{height:auto;min-height:100%;grid-template-rows:auto auto auto auto}
+ #portal:has(.portal-character-orbit) .sky-open-layout.no-specials{grid-template-rows:auto auto auto}
+ #portal:has(.portal-character-orbit) .sky-player-zone{height:auto;grid-template-rows:20px auto}
+ #portal .sky-player-zone>.portal-character-orbit{width:min(310px,88vw)}
+}
+
+@media(max-width:700px) and (orientation:portrait){
+}
+
+@media(max-width:700px) and (orientation:portrait){
+ #portal:has(.sky-open-layout):has(.portal-character-orbit) .portal-layout{align-items:start!important}
+ #portal .sky-player-zone>.portal-character-orbit{height:min(310px,88vw)}
+}
+
+@media(max-width:700px) and (orientation:portrait){
+ body[data-family] .picker-head:not(.compact-filters) .picker-tools{grid-template-columns:minmax(0,1fr);gap:8px}
+ body[data-family] .picker-head:not(.compact-filters) .picker-tools>*{grid-column:1;grid-row:auto;min-width:0;max-width:100%;box-sizing:border-box}
+ body[data-family] .picker-head:not(.compact-filters) .picker-quick-actions{width:max-content;justify-self:start}
+ .picker-title-row>div:first-child{min-width:0}.picker-title-actions{flex-shrink:0}
+}
+
+@media(max-width:700px) and (orientation:portrait){
+}
+
+body[data-family="lego"] .collection:not(.list-view) .figure-variant{height:12px;line-height:12px;min-height:12px}
+body[data-family="lego"] .collection:not(.list-view) .figure-name{height:14px;line-height:14px}
+body[data-family="lego"] .collection:not(.list-view) .figure-meta{height:12px;line-height:12px}
+@media(min-width:701px) and (orientation:landscape){
+ body:not(.picker-side-rail) .picker-tools{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+ body:not(.picker-side-rail) .picker-tools>input{flex:1 1 200px;width:auto;min-width:160px}
+ body:not(.picker-side-rail) .picker-tools>.vpp-select-button{flex:0 1 200px;width:auto}
+ body:not(.picker-side-rail) .picker-quick-actions{flex:0 0 auto;width:max-content}
+ body:not(.picker-side-rail) .picker-grid-size{flex:0 1 180px;width:180px;min-width:140px;box-sizing:border-box}
+}
+
+@media(pointer:coarse),(max-width:700px){
+ .slot-action-menu{box-sizing:border-box;width:auto!important;max-width:none!important;max-height:min(70dvh,520px);padding:8px 8px max(8px,env(safe-area-inset-bottom));border-radius:18px;overflow-x:hidden}
+ .slot-action-menu button{box-sizing:border-box;width:100%;min-width:0;min-height:48px;padding:12px 14px;font-size:15px;line-height:1.35;white-space:normal;overflow-wrap:anywhere;flex-shrink:0}
+ .slot-action-menu button .material-icon,.slot-action-menu button svg,.slot-action-menu button img{width:20px;height:20px;flex:0 0 20px}
+}

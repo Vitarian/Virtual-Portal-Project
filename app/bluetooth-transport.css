@@ -1,0 +1,19 @@
+.bluetooth-connection-controls{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:8px;align-items:stretch;margin:8px 0;min-width:0;grid-column:1/-1}
+.bluetooth-connection-controls select,.bluetooth-connection-controls>.btn{height:44px;min-height:44px;box-sizing:border-box;margin:0;font:inherit;font-size:14px;line-height:20px;padding:0 12px;min-width:0;border-radius:9px}
+.bluetooth-connection-controls>.btn[hidden]{display:none}
+.bluetooth-connection-controls:has(>.btn[hidden]){grid-template-columns:minmax(0,1fr)}
+.settings-row.portal-connection-row{display:grid;grid-template-columns:minmax(0,1fr);gap:10px}
+.portal-connection-row>.settings-row-icon{display:none}
+.portal-connection-row>.settings-row-main{min-width:0;width:100%}
+.portal-connection-row>.settings-action{height:44px;justify-content:center;width:100%;margin:0}
+dialog.bluetooth-dialog{width:min(440px,calc(100vw - 32px));max-height:calc(100dvh - 32px);padding:26px 22px;text-align:left;overflow:auto}
+.bluetooth-dialog h2{margin-bottom:8px}
+.bluetooth-dialog #bluetoothHint{margin:0 0 18px;min-height:40px}
+.bluetooth-devices{display:grid;gap:8px;max-height:38dvh;overflow:auto}
+.bluetooth-device{display:grid;gap:5px;width:100%;padding:14px;border:1px solid var(--line);border-radius:14px;background:var(--panel-2);text-align:left;cursor:pointer}
+.bluetooth-device strong{font-size:14px;color:var(--text)}
+.bluetooth-device span{font-size:11px;color:var(--muted);overflow-wrap:anywhere}
+.bluetooth-device:hover,.bluetooth-device:focus-visible{border-color:var(--accent);outline:2px solid transparent}
+.bluetooth-device:disabled{opacity:.55;cursor:wait}
+.bluetooth-actions{display:flex;flex-wrap:wrap;gap:8px;margin-top:20px}
+.bluetooth-actions .btn{flex:1;white-space:nowrap;font-size:12px}

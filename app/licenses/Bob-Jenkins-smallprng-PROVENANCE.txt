@@ -1,0 +1,12 @@
+Bob Jenkins small noncryptographic PRNG (32-bit 27/17 variant)
+Author: Bob Jenkins
+Source: https://burtleburtle.net/bob/rand/smallprng.html
+Checked: 2026-11-15
+
+The author states: "I wrote this PRNG. I place it in the public domain."
+
+VPP uses the published recurrence in pico-fw-bluetooth/src/infinity.c with
+explicit uint32_t arithmetic and 23 initialization steps for compatibility
+with the existing Infinity protocol, instead of the article's 20 steps.
+This provenance note covers that RNG only, not the entire Infinity module
+or any other protocol implementation. It is not a new license grant by VPP.

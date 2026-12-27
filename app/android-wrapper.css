@@ -1,0 +1,15 @@
+dialog.nfc-dialog{width:min(360px,calc(100vw - 32px));padding:30px 24px 22px;border:1px solid var(--line,#304461);border-radius:24px;color:var(--text,#eaf4ff);background:var(--panel,#101c2d);box-shadow:0 24px 100px #0009;text-align:center;overflow:hidden}
+dialog.nfc-dialog::backdrop{background:#020711c9;backdrop-filter:blur(12px)}
+.nfc-orbit{position:relative;display:grid;place-items:center;margin:12px auto 30px;width:116px;height:116px;color:var(--accent,#67a6ff)}
+.nfc-orbit::before,.nfc-orbit::after{content:"";position:absolute;inset:0;border:1px solid currentColor;border-radius:50%;animation:nfc-pulse 2.4s ease-out infinite}
+.nfc-orbit::after{animation-delay:1.2s}
+.nfc-orbit svg{width:52px;height:52px;filter:drop-shadow(0 0 14px currentColor)}
+.nfc-dialog[data-state=reading] .nfc-orbit::before,.nfc-dialog[data-state=reading] .nfc-orbit::after{animation-duration:1s}
+.nfc-dialog[data-state=error] .nfc-orbit{color:#ff958e}
+.nfc-dialog[data-state=success] .nfc-orbit{color:#78e8ab}
+.nfc-dialog[data-state=error] .nfc-orbit::before,.nfc-dialog[data-state=error] .nfc-orbit::after{animation:none;opacity:.25}
+.nfc-dialog h2{font-size:22px;margin:0 0 12px}.nfc-dialog p{font-size:13px;line-height:1.6;color:var(--muted,#a9b9cd);min-height:42px}.nfc-actions{display:flex;justify-content:center;gap:10px;margin-top:22px}.nfc-dialog .nfc-kicker{font-size:9px;letter-spacing:.18em;text-transform:uppercase;color:var(--accent,#67a6ff);margin:0 0 12px;min-height:0}
+.chrome-btn.nfc-button svg{width:21px;height:21px;color:var(--text,#eaf4ff)}
+@keyframes nfc-pulse{0%{transform:scale(.65);opacity:.8}100%{transform:scale(1.35);opacity:0}}
+@media(prefers-reduced-motion:reduce){.nfc-orbit::before,.nfc-orbit::after{animation:none;opacity:.3}}
+html.minimal-animations .nfc-orbit::before,html.minimal-animations .nfc-orbit::after{animation:none;opacity:.3}

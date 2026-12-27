@@ -1,0 +1,9 @@
+Downloaded from the official Lucide repository:
+https://raw.githubusercontent.com/lucide-icons/lucide/main/icons/lock-keyhole.svg
+https://raw.githubusercontent.com/lucide-icons/lucide/main/icons/gamepad-2.svg
+https://raw.githubusercontent.com/lucide-icons/lucide/main/LICENSE
+SVG sources retained without modifications.
+
+Filled lock: https://raw.githubusercontent.com/google/material-design-icons/master/src/action/lock/materialicons/24px.svg
+License: LICENSE-material-icons (Apache 2.0)
+Disconnect: https://raw.githubusercontent.com/lucide-icons/lucide/main/icons/log-out.svg

@@ -1,0 +1,25 @@
+{
+  "gameClassFilter": {
+    "disney:Skydome": "Skydome",
+    "disney:Toy": "Toy",
+    "disney:Terrain": "Terrain",
+    "disney:Team Up": "Team Up",
+    "disney:Mount": "Mount",
+    "disney:Glider": "Glider",
+    "disney:Costume": "Costume",
+    "disney:Aircraft": "Aircraft",
+    "disney:Ability": "Ability",
+    "disney:Vehicle": "Vehicle",
+    "disney:Toy Box Games": "Toy Box Games",
+    "disney:Play Sets": "Play Sets"
+  },
+  "game": {
+    "1.0": "Disney Infinity 1.0",
+    "2.0": "Disney Infinity 2.0",
+    "3.0": "Disney Infinity 3.0"
+  },
+  "connectionType": {
+    "bluetooth": "Bluetooth",
+    "wifi": "Wi-Fi"
+  }
+}

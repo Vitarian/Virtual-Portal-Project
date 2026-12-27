@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="156" viewBox="0 0 256 156">
+<defs><linearGradient id="castle" x2="0" y2="1"><stop stop-color="#b6a0ff"/><stop offset="1" stop-color="#6265d9"/></linearGradient></defs>
+<ellipse cx="128" cy="133" rx="76" ry="13" fill="#303f78" stroke="#9daeff" stroke-width="3"/>
+<g fill="url(#castle)" stroke="#e2dbff" stroke-width="3" stroke-linejoin="round">
+<path d="M79 126V60h25v66M152 126V60h25v66M104 126V79h48v47Z"/>
+<path d="m73 60 18-27 19 27Zm73 0 18-27 19 27ZM114 79V49h28v30"/>
+<path d="m109 49 19-29 19 29Z"/>
+</g><path d="M119 128v-19a9 9 0 0 1 18 0v19" fill="#253261"/>
+<path d="M128 20V7l22 5-22 6" fill="#ffd675" stroke="#ffd675" stroke-width="2" stroke-linejoin="round"/>
+<path d="M88 77h7v12h-7zm73 0h7v12h-7zm-36-18h6v11h-6z" fill="#ffe9a5"/>
+</svg>
