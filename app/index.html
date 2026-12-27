@@ -301,8 +301,8 @@ body[data-family="lego"]{--family-accent:#48d4ff;--family-accent-2:#ffcf45}
 .lego-zone .plus{transition:border-color var(--lego-led-ms,0ms) linear,background-color var(--lego-led-ms,0ms) linear,box-shadow var(--lego-led-ms,0ms) linear}
 body[data-family="disney"]{--family-accent:#56c9ff;--family-accent-2:#cf6cff}
 .disney-portal-ui{
-  --disney-main-size:clamp(72px,min(64%,48vh),300px);
-  --disney-small-size:clamp(36px,min(32%,24vh),150px);
+    --disney-main-size: clamp(72px, min(80%, 48vh), 300px);
+    --disney-small-size: clamp(36px, min(40%, 24vh), 150px);
 }
 .disney-portal-ui .portal-head h3{background:linear-gradient(90deg,#55cfff,#f7fbff 42%,#ffb24a 58%,#dc72ff);background-clip:text;-webkit-background-clip:text;color:transparent;text-shadow:0 0 22px #65c6ff1d}
 .disney-layout{place-items:center}
@@ -1603,8 +1603,8 @@ html[data-theme] .app-chrome{
   .sky-special-label{font-size:5.5px;line-height:11px;max-width:66px}
   .sky-special-item{grid-template-rows:var(--sky-special-size) 11px}
   .disney-portal-ui{
-    --disney-main-size:clamp(88px,min(39vw,19.5dvh),176px);
-    --disney-small-size:calc(var(--disney-main-size) / 2)
+      --disney-main-size: clamp(88px, min(50vw, 20.5dvh), 200px);
+      --disney-small-size: calc(var(--disney-main-size) / 2)
   }
   .disney-base-layout{
     width:100%;height:100%;grid-template-columns:minmax(0,1fr);grid-template-rows:repeat(3,minmax(0,1fr));
