@@ -6,7 +6,7 @@
 
 Manage your **Skylanders**, **LEGO Dimensions** and **Disney Infinity** portals from one clean interface.
 
-[**Open Virtual Portal →**](vitarian.github.io/Virtual-Portal-Project)
+[**Open Virtual Portal →**](https://vitarian.github.io/Virtual-Portal-Project/)
 
 </div>
 
