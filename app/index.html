@@ -301,23 +301,31 @@ body[data-family="lego"]{--family-accent:#48d4ff;--family-accent-2:#ffcf45}
 .lego-zone .plus{transition:border-color var(--lego-led-ms,0ms) linear,background-color var(--lego-led-ms,0ms) linear,box-shadow var(--lego-led-ms,0ms) linear}
 body[data-family="disney"]{--family-accent:#56c9ff;--family-accent-2:#cf6cff}
 .disney-portal-ui{
-    --disney-main-size: clamp(72px, min(80%, 48vh), 300px);
-    --disney-small-size: clamp(36px, min(40%, 24vh), 150px);
+  --disney-main-size: clamp(72px,min(90%,56vh),300px);
+  --disney-small-size:clamp(36px,min(55%,24vh),150px);
 }
 .disney-portal-ui .portal-head h3{background:linear-gradient(90deg,#55cfff,#f7fbff 42%,#ffb24a 58%,#dc72ff);background-clip:text;-webkit-background-clip:text;color:transparent;text-shadow:0 0 22px #65c6ff1d}
 .disney-layout{place-items:center}
 .disney-base-layout{
   --disney-divider:var(--family-accent);
-  position:relative;width:min(1180px,100%);height:100%;display:grid;
-  grid-template-columns:repeat(3,minmax(0,1fr));align-items:stretch;justify-items:stretch;
-  gap:0;overflow:hidden;padding:0 clamp(6px,1vw,14px);box-sizing:border-box;
+  position:relative;
+  width:min(1180px,100%);
+  height:100%;
+  display:grid;
+  grid-template-columns: minmax(0, 1.15fr) minmax(0, 0.7fr) minmax(0, 1.15fr);
+  align-items:stretch;
+  justify-items:stretch;
+  gap:0;
+  overflow:hidden;
+  padding:0 clamp(6px,1vw,14px);
+  box-sizing:border-box;
 }
 .disney-base-layout::before,.disney-base-layout::after{
   content:"";position:absolute;top:7%;bottom:7%;width:1px;pointer-events:none;z-index:3;
   background:linear-gradient(180deg,transparent 0%,color-mix(in srgb,var(--disney-divider) 38%,#637d85) 24%,color-mix(in srgb,var(--disney-divider) 38%,#637d85) 76%,transparent 100%);
 }
-.disney-base-layout::before{left:33.333%}
-.disney-base-layout::after{left:66.666%}
+.disney-base-layout::before{left: 38.333%;}
+.disney-base-layout::after{left: 61.666%;}
 .disney-stack{
   --disney-accent:#60c9ff;position:relative;z-index:1;display:grid;
   grid-template-rows:auto auto auto;align-content:center;justify-items:center;
@@ -331,6 +339,11 @@ body[data-family="disney"]{--family-accent:#56c9ff;--family-accent-2:#cf6cff}
 .disney-center-stack>.disney-slot-shell.center-main{justify-self:center;align-self:center}
 .disney-disc-row{
   display:flex;align-items:center;justify-content:space-around;gap:0;width:100%;margin:0;
+}
+.disney-center-stack .disney-disc-row {
+    flex-direction: column;
+    grid-row: 2 / -1;
+    gap: 20px
 }
 .disney-center-stack{padding-inline:clamp(8px,1vw,14px)}
 html[data-theme]:not([data-theme="original"]) .disney-base-layout{--disney-divider:var(--accent)}
@@ -1603,19 +1616,19 @@ html[data-theme] .app-chrome{
   .sky-special-label{font-size:5.5px;line-height:11px;max-width:66px}
   .sky-special-item{grid-template-rows:var(--sky-special-size) 11px}
   .disney-portal-ui{
-      --disney-main-size: clamp(88px, min(50vw, 20.5dvh), 200px);
-      --disney-small-size: calc(var(--disney-main-size) / 2)
+    --disney-main-size:clamp(88px,min(68vw,28.5dvh),250px);
+    --disney-small-size:calc(var(--disney-main-size) / 2.5)
   }
   .disney-base-layout{
-    width:100%;height:100%;grid-template-columns:minmax(0,1fr);grid-template-rows:repeat(3,minmax(0,1fr));
+    width:100%;height:100%;grid-template-columns:minmax(0,1fr);grid-template-rows:minmax(0, 1.15fr) minmax(0, 0.7fr) minmax(0, 1.15fr);
     padding:2px 3px;overflow:hidden
   }
   .disney-base-layout::before,.disney-base-layout::after{
     left:7%;right:7%;width:auto;height:1px;top:auto;bottom:auto;
     background:linear-gradient(90deg,transparent 0%,color-mix(in srgb,var(--disney-divider) 38%,#637d85) 24%,color-mix(in srgb,var(--disney-divider) 38%,#637d85) 76%,transparent 100%)
   }
-  .disney-base-layout::before{top:33.333%}
-  .disney-base-layout::after{top:66.666%}
+  .disney-base-layout::before{top:38.333%}
+  .disney-base-layout::after{top:61.666%}
   .disney-stack{
     width:100%;height:100%;min-height:0;grid-template-columns:var(--disney-main-size) var(--disney-small-size);
     grid-template-rows:15px minmax(0,1fr);column-gap:clamp(16px,7vw,34px);row-gap:1px;
@@ -1626,8 +1639,13 @@ html[data-theme] .app-chrome{
     grid-column:1;grid-row:2;justify-self:center;align-self:center
   }
   .disney-disc-row{
-    grid-column:2;grid-row:2;width:var(--disney-small-size);height:calc(var(--disney-small-size) * 2 + clamp(8px,1.8vh,14px));
-    flex-direction:column;justify-content:space-between;align-items:center;gap:clamp(8px,1.8vh,14px);margin:0
+    grid-column:2;grid-row:2;width:var(--disney-small-size);height:100%;
+    flex-direction:column;justify-content:space-around;align-items:center;gap:clamp(8px,1.8vh,14px);margin:0
+  }
+  .disney-center-stack .disney-disc-row {
+        flex-direction: row;
+        grid-column: 1 / -1;
+        justify-content: center
   }
   .disney-center-stack{padding-inline:6px}
   .lego-portal-ui{
@@ -5137,8 +5155,8 @@ function renderDisney(){return `<div class="portal-canvas disney-portal-ui">
 
       <section class="disney-stack disney-center-stack disney-center-zone">
         <div class="disney-stack-title">CENTER</div>
-        ${disneySlotHtml(0,'Play Set / Toy Box Game / Power Disc','square','center-main',1)}
         <div class="disney-disc-row">
+          ${disneySlotHtml(0,'Power Disc 1','square','center-disc',4)}
           ${disneySlotHtml(1,'Power Disc 1','square','center-disc',5)}
           ${disneySlotHtml(2,'Power Disc 2','square','center-disc',6)}
         </div>
@@ -5328,10 +5346,11 @@ function fitLegoPortalLayout(){
     const sideTop=center*.54;
     return {gap,w:cluster*2+middle,h:sideTop+cluster};
   };
-  let lo=24,hi=150;
-  for(let n=0;n<28;n++){
+  const fitW=safeW*.9,fitH=safeH*.9;
+  let lo=24,hi=Math.max(150,fitW,fitH);
+  for(let n=0;n<32;n++){
     const mid=(lo+hi)/2,d=dims(mid);
-    if(d.w<=safeW&&d.h<=safeH)lo=mid;else hi=mid;
+    if(d.w<=fitW&&d.h<=fitH)lo=mid;else hi=mid;
   }
   const side=Math.max(24,Math.floor(lo*10)/10),d=dims(side);
   ui.style.setProperty('--lego-side-size',side+'px');
