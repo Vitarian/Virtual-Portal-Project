@@ -11,7 +11,7 @@
  .portal-character-orbit.vpp-orbit-cover > svg {position:absolute!important;inset:0!important;width:100%!important;height:100%!important;pointer-events:none;}
  .portal-character-orbit.vpp-orbit-cover .vpp-orbit-history {position:absolute;left:var(--history-x);top:var(--history-y);transform:translate(-50%,-50%);width:10%;height:10%;display:grid;place-items:center;pointer-events:none;z-index:3;}
  .portal-character-orbit.vpp-orbit-cover .vpp-orbit-history[hidden] {display:none!important;}
- .portal-character-orbit.vpp-orbit-cover .vpp-orbit-history img {width:100%;height:100%;object-fit:contain;filter:brightness(0) invert(1);opacity:.68;}
+ .portal-character-orbit.vpp-orbit-cover .vpp-orbit-history img {width:100%;height:100%;object-fit:contain;filter:brightness(0) invert(1);opacity:.68;user-select:none;}
  #portal.portal-entering .portal-character-orbit.vpp-orbit-cover {animation:portalSlotPop .58s cubic-bezier(.18,.89,.32,1.25) both!important;animation-delay:calc(90ms + var(--orbit-enter-i,0)*65ms)!important;}
  #portal.portal-entering .sky-p2 .portal-character-orbit.vpp-orbit-cover {--orbit-enter-i:1;}
  #portal.portal-entering .disney-p2 .portal-character-orbit.vpp-orbit-cover {--orbit-enter-i:2;}
