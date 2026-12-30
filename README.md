@@ -17,11 +17,11 @@ Virtual Portal is a browser-based portal emulator for toys-to-life games.
 It covers three portal systems:
 
 <p align="center">
-  <img src="assets/branding/skylanders.png" width="28%" alt="Skylanders">
+  <img src="app/assets/cards/skylanders/main_logo.png" width="28%" alt="Skylanders">
   &nbsp;&nbsp;
-  <img src="assets/branding/disney-infinity.png" width="28%" alt="Disney Infinity">
+  <img src="app/assets/cards/disney-infinity/main_logo.png" width="28%" alt="Disney Infinity">
   &nbsp;&nbsp;
-  <img src="assets/branding/lego-dimensions.png" width="28%" alt="LEGO Dimensions">
+  <img src="app/assets/cards/lego-dimensions/main_logo.png" width="28%" alt="LEGO Dimensions">
 </p>The interface handles portal operation, figure management and hardware configuration.
 
 Compatibility
