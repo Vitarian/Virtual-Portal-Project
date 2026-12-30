@@ -1,37 +1,52 @@
-<div align="center">
+Virtual Portal Project
 
-# Virtual Portal
+<p align="center">
+  <img src="assets/branding/logo.png" width="110" alt="Virtual Portal">
+  <br><br>
+  <a href="https://vitarian.github.io/Virtual-Portal-Project/">
+    <img src="https://img.shields.io/badge/Visit%20Virtual%20Portal-5865F6?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Visit Virtual Portal">
+  </a>
+  <br><br>
+  <sub>Skylanders · Disney Infinity · LEGO Dimensions</sub>
+</p>---
 
-### Bring your figures to life.
+Overview
 
-Manage your **Skylanders**, **LEGO Dimensions** and **Disney Infinity** portals from one clean interface.
+Virtual Portal is a browser-based portal emulator for toys-to-life games.
 
-[**Open Virtual Portal →**](https://vitarian.github.io/Virtual-Portal-Project/)
+It covers three portal systems:
 
-</div>
+<p align="center">
+  <img src="assets/branding/skylanders.png" width="28%" alt="Skylanders">
+  &nbsp;&nbsp;
+  <img src="assets/branding/disney-infinity.png" width="28%" alt="Disney Infinity">
+  &nbsp;&nbsp;
+  <img src="assets/branding/lego-dimensions.png" width="28%" alt="LEGO Dimensions">
+</p>The interface handles portal operation, figure management and hardware configuration.
 
----
+Compatibility
 
-## Your portal, at a glance
+<details>
+<summary><b>Portal systems</b></summary>System| Emulator
+Skylanders| Skylanders Portal Emulator
+Disney Infinity| Disney Infinity Portal Emulator
+LEGO Dimensions| LEGO Dimensions Portal Emulator
 
-See every portal slot and its active figure. Load, swap and remove figures, then keep your recent picks close for quick changes during play.
+</details><details>
+<summary><b>Hardware</b></summary>Board| Connection
+Raspberry Pi Pico W| Wi-Fi
+ESP32-S3| Wi-Fi
 
-## One library for three worlds
+</details>Usage
 
-Browse and search your collection, filter by game or figure type, and sort or group items by useful details. Manage your own figure dumps, artwork, favorites and backups in the same place.
+The application is hosted on GitHub Pages and runs directly in a browser.
 
-## Make it yours
+<p align="center">
+  <a href="https://vitarian.github.io/Virtual-Portal-Project/">
+    <img src="https://img.shields.io/badge/Launch%20Web%20Application-5865F2?style=for-the-badge" alt="Launch web application">
+  </a>
+</p>---
 
-Choose a theme, adjust the catalogue layout and tune the controls for your screen. The layout works on desktop and mobile.
-
-## Connect and play
-
-Use a supported **Pico W** or **ESP32-S3** portal over Wi-Fi. On Android, connect over Bluetooth and use NFC tools where supported.
-
-Need firmware? Choose your board and edition on the project home page. For a Pico W, download the UF2, connect the Pico while holding **BOOTSEL**, then copy the file to the **RPI-RP2** drive.
-
-<div align="center">
-
-**Skylanders · LEGO Dimensions · Disney Infinity**
-
-</div>
+<p align="center">
+  <sub>Unofficial project. Not affiliated with Activision, Disney, Warner Bros. or LEGO.</sub>
+</p>
