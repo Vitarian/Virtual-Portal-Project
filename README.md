@@ -1,7 +1,7 @@
 Virtual Portal Project
 
 <p align="center">
-  <img src="assets/branding/logo.png" width="110" alt="Virtual Portal">
+  <img src="app/assets/branding/logo.png" width="110" alt="Virtual Portal">
   <br><br>
   <a href="https://vitarian.github.io/Virtual-Portal-Project/">
     <img src="https://img.shields.io/badge/Visit%20Virtual%20Portal-5865F6?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Visit Virtual Portal">
