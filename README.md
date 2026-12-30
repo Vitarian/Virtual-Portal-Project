@@ -1,5 +1,3 @@
-Virtual Portal
-
 <p align="center">
   <img src="app/assets/branding/icon.png" width="110" alt="Virtual Portal">
   <br><br>
